@@ -7,9 +7,20 @@ a.logo.navbar-brand {
 	min-height: 85px;
 }
 
+.s-header .middle-c h1 {
+		line-height: 60px!important;
+	}
+
 /* -------------------------------------------------------
-                     phone & tablet 
+                     phone & tablet
 -------------------------------------------------------- */
+
+@media only screen and (max-width: 1024px) {
+	.s-header .middle-c img {
+		display: none;
+	}
+}
+
 @media only screen and (min-width: 601px) and (max-width: 999px) {
 	.navbar-fixed-top {
 		margin-bottom: 0;
@@ -37,7 +48,7 @@ a.logo.navbar-brand {
     	margin-bottom: 0px;
 	}
 	.facts {
-		padding-bottom: 80px; 
+		padding-bottom: 80px;
 	}
 	.facts .fact-item {
 	    margin-bottom: 40px;
@@ -121,16 +132,6 @@ a.logo.navbar-brand {
 	}
 }
 
-@media (max-width: 560px) {
-	.work .work-item {
-    	width: 98.5%;
-	}
-	.work .filter-work a {
-	    margin-bottom: 15px;
-	    display: inline-block;
-	}
-}
-
 @media (max-width: 403px) {
 	.s-header .middle-c a {
 	    margin-bottom: 15px;
@@ -138,9 +139,6 @@ a.logo.navbar-brand {
 }
 
 @media (max-width: 375px) {
-	.social-icon span {
-    	margin-bottom: 7px;
-    }
     .s-header .middle-c h3 {
 	    padding: 0 7px;
 	}
@@ -148,11 +146,8 @@ a.logo.navbar-brand {
 
 @media only screen and (max-width: 600px) {
 	.s-header .middle-c h1 {
-		line-height: 70px!important;
-	}
-
-	.contact h4 {
-		line-height: 70px!important;
+		margin-top: 50px;
+		line-height: 50px!important;
 	}
 }
 
@@ -168,5 +163,9 @@ a.logo.navbar-brand {
 
 	.s-header .middle-c h1 {
 		line-height: 60px!important;
+	}
+
+	.s-header .middle-c img {
+		display: none;
 	}
 }

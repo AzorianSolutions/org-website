@@ -207,25 +207,53 @@ img {
   letter-spacing: 2px;
 }
 .s-header .middle-c a {
-  margin: 0 15px;
-  display: inline-block;
-  font-size: 11.5px;
-  padding: 8px 30px;
-  border: 1px solid #fff;
-  letter-spacing: 2px;
-  transition: all 0.3s ease-in-out;
-  -webkit-transition: all 0.3s ease-in-out;
-  -moz-transition: all 0.3s ease-in-out;
-  -ms-transition: all 0.3s ease-in-out;
-  -o-transition: all 0.3s ease-in-out;
-  text-transform: uppercase;
-  background: transparent;
+  /*margin: 0 15px;*/
+  /*display: inline-block;*/
+  /*font-size: 11.5px;*/
+  /*padding: 8px 30px;*/
+  /*border: 1px solid #fff;*/
+  /*letter-spacing: 2px;*/
+  /*transition: all 0.3s ease-in-out;*/
+  /*-webkit-transition: all 0.3s ease-in-out;*/
+  /*-moz-transition: all 0.3s ease-in-out;*/
+  /*-ms-transition: all 0.3s ease-in-out;*/
+  /*-o-transition: all 0.3s ease-in-out;*/
+  /*text-transform: uppercase;*/
+  /*background: transparent;*/
+  text-decoration: underline;
   color: #FFF;
 }
 .s-header .middle-c a:hover {
   background: #FFF;
   color: #232323;
 }
+
+.s-header .middle-c img {
+    max-height: 300px;
+    object-fit: cover;
+    object-position: center;
+
+    /* Curved corners */
+    border-radius: 100px;
+
+    /* Fade edges into dark background */
+    -webkit-mask-image: radial-gradient(
+        ellipse 55% 55% at center,
+        black 70%,
+        rgba(0, 0, 0, 0.85) 80%,
+        rgba(0, 0, 0, 0.35) 92%,
+        transparent 100%
+    );
+
+    mask-image: radial-gradient(
+        ellipse 55% 55% at center,
+        black 50%,
+        rgba(0, 0, 0, 0.85) 80%,
+        rgba(0, 0, 0, 0.35) 92%,
+        transparent 100%
+    );
+}
+
 .s-header .middle-c .b-act {
   color: #FFF;
 }
