@@ -4,7 +4,8 @@ import React, {useEffect} from "react";
 import {CssBaseline, Container, Stack} from "@mui/material";
 import {ThemeProvider} from "@mui/material/styles";
 import {Provider} from "react-redux";
-import ReactGA from "react-ga4";
+import {initCookieYes} from "@cookieyes/nextjs";
+import {ga4} from "@cookieyes/scripts";
 import {useTheme} from "@/components/theme";
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
@@ -17,7 +18,11 @@ export default function Providers({children}: { children: React.ReactNode }) {
         const gaId = process.env.NEXT_PUBLIC_WEB_GA_ID;
 
         if (process.env.NODE_ENV === "production" && gaId) {
-            ReactGA.initialize(gaId);
+            initCookieYes({
+                mode: "cookie-only",
+                regulation: "GDPR",
+                integrations: [ga4({measurementId: "G-XXXXXXX"})],
+            });
         }
     }, []);
 

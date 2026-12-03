@@ -1,9 +1,8 @@
 import type {Metadata} from "next";
 import {Geist, Geist_Mono} from "next/font/google";
 import React from "react";
-
 import Providers from "./providers";
-
+import CookieYesLoader from "./cookieyes-loader";
 import "./global.scss";
 
 const geistSans = Geist({
@@ -32,6 +31,7 @@ export default function RootLayout({children}: { children: React.ReactNode }) {
             className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
         >
         <body>
+        <CookieYesLoader/>
         <Providers>
             {children}
         </Providers>
