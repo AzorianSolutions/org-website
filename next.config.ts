@@ -7,8 +7,6 @@ const nextConfig: NextConfig = {
     unoptimized: true
   },
   trailingSlash: false,
-  cacheComponents: true,
-  partialPrefetching: true,
   reactCompiler: true,
   turbopack: {
     rules: {

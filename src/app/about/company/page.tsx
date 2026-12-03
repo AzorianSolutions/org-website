@@ -5,7 +5,7 @@ import {
     Box, Container, Stack, Grid, Typography,
 } from '@mui/material';
 import MissionPhoto1 from '@/assets/img/about-company-mission-img1.jpg';
-import FounderPortrait from '@/assets/img/founder-portrait.png';
+import FounderPortrait from '@/assets/img/founder-portrait-white-bg-gradient.png';
 
 const Page = () => {
     return (
@@ -28,8 +28,7 @@ const Page = () => {
                                     aspectRatio: '568 / 400',
                                     lineHeight: 0,
                                     filter: 'drop-shadow(0 4px 12px rgba(0,0,0,0.12))',
-                                    maskImage: 'radial-gradient(ellipse at center, black 60%, transparent 100%)',
-                                    WebkitMaskImage: 'radial-gradient(ellipse at center, black 60%, transparent 100%)',
+
                                 }}
                             >
                                 <Image
@@ -109,14 +108,9 @@ const Page = () => {
                             <Box
                                 sx={{
                                     position: 'relative',
-                                    display: 'block',
                                     width: '100%',
                                     maxWidth: '568px',
-                                    aspectRatio: '1086 / 1448',
                                     lineHeight: 0,
-                                    filter: 'drop-shadow(0 4px 12px rgba(0,0,0,0.12))',
-                                    maskImage: 'radial-gradient(ellipse at center, black 60%, transparent 100%)',
-                                    WebkitMaskImage: 'radial-gradient(ellipse at center, black 60%, transparent 100%)',
                                 }}
                             >
                                 <Image
@@ -126,7 +120,7 @@ const Page = () => {
                                     style={{
                                         display: 'block',
                                         width: '100%',
-                                        height: '100%',
+                                        height: 'auto',
                                         objectFit: 'contain',
                                     }}
                                 />
