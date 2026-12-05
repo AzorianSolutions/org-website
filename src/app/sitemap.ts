@@ -22,5 +22,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
     return paths.map((path) => ({
         url: new URL(path === "/" ? path : `${path}/`, BASE_URL).href,
+        changeFrequency: 'monthly',
+        priority: 0.8,
     }));
 }
