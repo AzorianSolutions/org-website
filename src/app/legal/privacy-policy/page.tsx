@@ -6,8 +6,8 @@ import {
 const Page = () => {
     return (
         <>
-            <Container sx={{pt: 5}}>
-                <Stack spacing={6}>
+            <Container sx={{pt: {xs: 4, md: 7}}}>
+                <Stack spacing={{xs: 4, md: 7}}>
                     <Box sx={{display: 'flex', justifyContent: 'center'}}>
                         <Typography variant="h1" className="pageHeader">
                             Privacy Policy

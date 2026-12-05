@@ -6,13 +6,13 @@ import {Box, Button, Container, Divider, Grid, Paper, Stack, Typography} from "@
 import IconPaper from "@/components/IconPaper";
 import WifiIcon from "@mui/icons-material/Wifi";
 import HomeWorkIcon from "@mui/icons-material/HomeWork";
-import IntroImage from "@/assets/img/surveillance-systems-intro.png";
-import ApproachImage from "@/assets/img/surveillance-systems-approach.png";
+import IntroImage from "@/assets/img/surveillance-systems-intro.webp";
+import ApproachImage from "@/assets/img/surveillance-systems-approach.webp";
 
 const Page = () => {
     return (
-        <Container sx={{pt: 5, pb: 6}}>
-            <Stack spacing={6}>
+        <Container sx={{pt: {xs: 4, md: 7}, pb: 6}}>
+            <Stack spacing={{xs: 4, md: 7}}>
                 <Typography variant="h1" className="pageHeader" sx={{textAlign: "center"}}>Surveillance
                     Systems</Typography>
                 <Grid container spacing={4} sx={{alignItems: "center"}}>
@@ -23,7 +23,7 @@ const Page = () => {
                             useful visibility into your property or business. Our approach considers coverage, recording
                             quality, reliability, and the ability to retrieve meaningful information when you need
                             it.</Typography>
-                        <Button component={Link} href="/contact" variant="outlined">Discuss your needs</Button>
+                        <Button component={Link} href="/contact" variant="contained">Discuss your needs</Button>
                     </Grid>
                     <Grid size={{xs: 12, md: 6}}>
                         <Box
@@ -121,7 +121,7 @@ const Page = () => {
                             <Image
                                 src={ApproachImage}
                                 alt="Surveillance Systems Approach Photo"
-                                priority
+                                loading="lazy"
                                 style={{
                                     display: 'block',
                                     width: '100%',
@@ -159,7 +159,7 @@ const Page = () => {
                         system, tell us what you want to accomplish. We can help you evaluate the next
                         steps.</Typography>
                     <Stack direction={{xs: "column", sm: "row"}} spacing={2} sx={{justifyContent: "center"}}>
-                        <Button component={Link} href="/contact" variant="outlined">Contact us</Button>
+                        <Button component={Link} href="/contact" variant="contained">Contact us</Button>
                         <Button component={Link} href="/services" variant="outlined">Explore all services</Button>
                     </Stack>
                 </Paper>

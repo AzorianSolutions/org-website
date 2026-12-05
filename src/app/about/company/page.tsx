@@ -3,13 +3,13 @@ import * as React from "react";
 import Image from "next/image";
 import Link from "next/link";
 import {Box, Button, Container, Divider, Grid, Stack, Typography} from "@mui/material";
-import MissionImage from '@/assets/img/about-company-mission.png';
-import FounderPortrait from '@/assets/img/founder-portrait-white-bg-gradient.png';
+import MissionImage from '@/assets/img/about-company-mission.webp';
+import FounderPortrait from '@/assets/img/founder-portrait.webp';
 
 const Page = () => {
     return (
-        <Container sx={{pt: 5, pb: 6}}>
-            <Stack spacing={6}>
+        <Container sx={{pt: {xs: 4, md: 7}, pb: 6}}>
+            <Stack spacing={{xs: 4, md: 7}}>
                 <Typography variant="h1" className="pageHeader" sx={{textAlign: "center"}}>About Us</Typography>
                 <Grid container spacing={4} sx={{alignItems: "center"}}>
                     <Grid size={{xs: 12, md: 6}}>

@@ -1,11 +1,9 @@
 "use client";
 
-import React, {useEffect} from "react";
+import React from "react";
 import {CssBaseline, Container, Stack} from "@mui/material";
 import {ThemeProvider} from "@mui/material/styles";
 import {Provider} from "react-redux";
-import {initCookieYes} from "@cookieyes/nextjs";
-import {ga4} from "@cookieyes/scripts";
 import {useTheme} from "@/components/theme";
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
@@ -14,26 +12,17 @@ import store from "@/store/store";
 export default function Providers({children}: { children: React.ReactNode }) {
     const theme = useTheme();
 
-    useEffect(() => {
-        const gaId = process.env.NEXT_PUBLIC_WEB_GA_ID;
 
-        if (process.env.NODE_ENV === "production" && gaId) {
-            initCookieYes({
-                mode: "cookie-only",
-                regulation: "GDPR",
-                integrations: [ga4({measurementId: "G-XXXXXXX"})],
-            });
-        }
-    }, []);
 
     return (
         <Provider store={store}>
-            <CssBaseline/>
             <ThemeProvider theme={theme}>
+                <CssBaseline/>
+                <a className="skip-link" href="#main-content">Skip to content</a>
                 <Container maxWidth={false} disableGutters>
-                    <Stack>
+                    <Stack sx={{minHeight: "100vh"}}> 
                         <Header/>
-                        <Container maxWidth={false} disableGutters sx={{paddingX: 1, mb: '30px'}}>
+                        <Container component="main" id="main-content" maxWidth={false} disableGutters sx={{flex: 1, pb: {xs: 5, md: 8}}}>
                             {children}
                         </Container>
                         <Footer/>

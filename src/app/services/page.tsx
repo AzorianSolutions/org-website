@@ -14,8 +14,8 @@ import ArchitectureIcon from '@mui/icons-material/Architecture';
 const Page = () => {
     return (
         <>
-            <Container sx={{pt: 5}}>
-                <Stack spacing={6}>
+            <Container sx={{pt: {xs: 4, md: 7}}}>
+                <Stack spacing={{xs: 4, md: 7}}>
                     <Box sx={{display: 'flex', justifyContent: 'center'}}>
                         <Typography variant="h1" className="pageHeader">
                             Services
@@ -89,7 +89,7 @@ const Page = () => {
                     <Box sx={{textAlign: "center", pb: 4}}>
                         <Typography variant="h2" className="sectionHeader">Not sure where to start?</Typography>
                         <Typography sx={{my: 2}}>Your needs may span several service areas. Tell us what you want to accomplish, and we can help identify a practical way forward.</Typography>
-                        <Button component={Link} href="/contact" variant="outlined">Discuss your project</Button>
+                        <Button component={Link} href="/contact" variant="contained">Discuss your project</Button>
                     </Box>
                 </Stack>
             </Container>

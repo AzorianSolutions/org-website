@@ -1,0 +1,269 @@
+next.config.ts(1,33): error TS2307: Cannot find module 'next' or its corresponding type declarations.
+src/app/about/careers/layout.tsx(1,29): error TS2307: Cannot find module 'next' or its corresponding type declarations.
+src/app/about/careers/layout.tsx(2,30): error TS2307: Cannot find module 'react' or its corresponding type declarations.
+src/app/about/careers/page.tsx(2,24): error TS2307: Cannot find module 'react' or its corresponding type declarations.
+src/app/about/careers/page.tsx(3,19): error TS2307: Cannot find module 'next/image' or its corresponding type declarations.
+src/app/about/careers/page.tsx(4,18): error TS2307: Cannot find module 'next/link' or its corresponding type declarations.
+src/app/about/careers/page.tsx(5,72): error TS2307: Cannot find module '@mui/material' or its corresponding type declarations.
+src/app/about/careers/page.tsx(6,24): error TS2307: Cannot find module '@/assets/img/about-careers.png' or its corresponding type declarations.
+src/app/about/careers/page.tsx(10,9): error TS2875: This JSX tag requires the module path 'react/jsx-runtime' to exist, but none could be found. Make sure you have types for the appropriate package installed.
+src/app/about/company/layout.tsx(1,29): error TS2307: Cannot find module 'next' or its corresponding type declarations.
+src/app/about/company/layout.tsx(2,30): error TS2307: Cannot find module 'react' or its corresponding type declarations.
+src/app/about/company/page.tsx(2,24): error TS2307: Cannot find module 'react' or its corresponding type declarations.
+src/app/about/company/page.tsx(3,19): error TS2307: Cannot find module 'next/image' or its corresponding type declarations.
+src/app/about/company/page.tsx(4,18): error TS2307: Cannot find module 'next/link' or its corresponding type declarations.
+src/app/about/company/page.tsx(5,72): error TS2307: Cannot find module '@mui/material' or its corresponding type declarations.
+src/app/about/company/page.tsx(6,26): error TS2307: Cannot find module '@/assets/img/about-company-mission.png' or its corresponding type declarations.
+src/app/about/company/page.tsx(7,29): error TS2307: Cannot find module '@/assets/img/founder-portrait-white-bg-gradient.png' or its corresponding type declarations.
+src/app/about/company/page.tsx(11,9): error TS2875: This JSX tag requires the module path 'react/jsx-runtime' to exist, but none could be found. Make sure you have types for the appropriate package installed.
+src/app/contact/layout.tsx(1,29): error TS2307: Cannot find module 'next' or its corresponding type declarations.
+src/app/contact/layout.tsx(2,30): error TS2307: Cannot find module 'react' or its corresponding type declarations.
+src/app/contact/page.tsx(2,24): error TS2307: Cannot find module 'react' or its corresponding type declarations.
+src/app/contact/page.tsx(3,19): error TS2307: Cannot find module 'next/image' or its corresponding type declarations.
+src/app/contact/page.tsx(4,18): error TS2307: Cannot find module 'next/link' or its corresponding type declarations.
+src/app/contact/page.tsx(5,79): error TS2307: Cannot find module '@mui/material' or its corresponding type declarations.
+src/app/contact/page.tsx(6,24): error TS2307: Cannot find module '@/assets/img/contact-us.png' or its corresponding type declarations.
+src/app/contact/page.tsx(10,9): error TS2875: This JSX tag requires the module path 'react/jsx-runtime' to exist, but none could be found. Make sure you have types for the appropriate package installed.
+src/app/cookieyes-loader.tsx(3,21): error TS2307: Cannot find module 'next/dynamic' or its corresponding type declarations.
+src/app/cookieyes-loader.tsx(16,12): error TS2875: This JSX tag requires the module path 'react/jsx-runtime' to exist, but none could be found. Make sure you have types for the appropriate package installed.
+src/app/home/SolutionsIntro.tsx(3,24): error TS2307: Cannot find module 'react' or its corresponding type declarations.
+src/app/home/SolutionsIntro.tsx(4,18): error TS2307: Cannot find module 'next/link' or its corresponding type declarations.
+src/app/home/SolutionsIntro.tsx(5,30): error TS2307: Cannot find module '@mui/icons-material/ArrowForward' or its corresponding type declarations.
+src/app/home/SolutionsIntro.tsx(16,8): error TS2307: Cannot find module '@mui/material' or its corresponding type declarations.
+src/app/home/SolutionsIntro.tsx(17,24): error TS2307: Cannot find module '@mui/material/styles' or its corresponding type declarations.
+src/app/home/SolutionsIntro.tsx(20,22): error TS2307: Cannot find module '@mui/icons-material/Wifi' or its corresponding type declarations.
+src/app/home/SolutionsIntro.tsx(21,30): error TS2307: Cannot find module '@mui/icons-material/Troubleshoot' or its corresponding type declarations.
+src/app/home/SolutionsIntro.tsx(22,32): error TS2307: Cannot find module '@mui/icons-material/ManageAccounts' or its corresponding type declarations.
+src/app/home/SolutionsIntro.tsx(23,21): error TS2307: Cannot find module '@mui/icons-material/Lan' or its corresponding type declarations.
+src/app/home/SolutionsIntro.tsx(24,39): error TS2307: Cannot find module '@mui/icons-material/ConnectWithoutContact' or its corresponding type declarations.
+src/app/home/SolutionsIntro.tsx(25,26): error TS2307: Cannot find module '@mui/icons-material/Videocam' or its corresponding type declarations.
+src/app/home/SolutionsIntro.tsx(26,31): error TS2307: Cannot find module '@mui/icons-material/VideoSettings' or its corresponding type declarations.
+src/app/home/SolutionsIntro.tsx(27,34): error TS2307: Cannot find module '@mui/icons-material/VideoCameraFront' or its corresponding type declarations.
+src/app/home/SolutionsIntro.tsx(28,23): error TS2307: Cannot find module '@mui/icons-material/House' or its corresponding type declarations.
+src/app/home/SolutionsIntro.tsx(29,26): error TS2307: Cannot find module '@mui/icons-material/HomeWork' or its corresponding type declarations.
+src/app/home/SolutionsIntro.tsx(30,26): error TS2307: Cannot find module '@mui/icons-material/Security' or its corresponding type declarations.
+src/app/home/SolutionsIntro.tsx(31,28): error TS2307: Cannot find module '@mui/icons-material/Assignment' or its corresponding type declarations.
+src/app/home/SolutionsIntro.tsx(32,30): error TS2307: Cannot find module '@mui/icons-material/Architecture' or its corresponding type declarations.
+src/app/home/SolutionsIntro.tsx(33,27): error TS2307: Cannot find module '@mui/icons-material/Handshake' or its corresponding type declarations.
+src/app/home/SolutionsIntro.tsx(43,9): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/home/SolutionsIntro.tsx(43,9): error TS2875: This JSX tag requires the module path 'react/jsx-runtime' to exist, but none could be found. Make sure you have types for the appropriate package installed.
+src/app/home/SolutionsIntro.tsx(51,9): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/layout.tsx(1,29): error TS2307: Cannot find module 'next' or its corresponding type declarations.
+src/app/layout.tsx(3,19): error TS2307: Cannot find module 'react' or its corresponding type declarations.
+src/app/layout.tsx(35,9): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/layout.tsx(35,9): error TS2875: This JSX tag requires the module path 'react/jsx-runtime' to exist, but none could be found. Make sure you have types for the appropriate package installed.
+src/app/layout.tsx(39,9): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/layout.tsx(44,9): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/layout.tsx(45,9): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/cookie-policy/layout.tsx(1,29): error TS2307: Cannot find module 'next' or its corresponding type declarations.
+src/app/legal/cookie-policy/layout.tsx(2,30): error TS2307: Cannot find module 'react' or its corresponding type declarations.
+src/app/legal/cookie-policy/page.tsx(1,24): error TS2307: Cannot find module 'react' or its corresponding type declarations.
+src/app/legal/cookie-policy/page.tsx(4,8): error TS2307: Cannot find module '@mui/material' or its corresponding type declarations.
+src/app/legal/cookie-policy/page.tsx(8,9): error TS2875: This JSX tag requires the module path 'react/jsx-runtime' to exist, but none could be found. Make sure you have types for the appropriate package installed.
+src/app/legal/cookie-policy/page.tsx(19,29): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/cookie-policy/page.tsx(19,59): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/cookie-policy/page.tsx(20,29): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/cookie-policy/page.tsx(20,58): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/cookie-policy/page.tsx(25,29): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/cookie-policy/page.tsx(25,34): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/cookie-policy/page.tsx(26,46): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/cookie-policy/page.tsx(27,48): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/cookie-policy/page.tsx(28,54): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/cookie-policy/page.tsx(29,53): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/cookie-policy/page.tsx(30,58): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/cookie-policy/page.tsx(118,29): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/cookie-policy/page.tsx(119,33): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/cookie-policy/page.tsx(119,77): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/cookie-policy/page.tsx(120,33): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/cookie-policy/page.tsx(120,73): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/cookie-policy/page.tsx(121,33): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/cookie-policy/page.tsx(121,76): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/cookie-policy/page.tsx(122,33): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/cookie-policy/page.tsx(122,78): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/cookie-policy/page.tsx(123,33): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/cookie-policy/page.tsx(123,92): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/cookie-policy/page.tsx(124,33): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/cookie-policy/page.tsx(124,101): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/cookie-policy/page.tsx(125,33): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/cookie-policy/page.tsx(125,106): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/cookie-policy/page.tsx(126,29): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/cookie-policy/page.tsx(183,29): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/cookie-policy/page.tsx(183,40): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/cookie-policy/page.tsx(183,49): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/cookie-policy/page.tsx(185,69): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/cookie-policy/page.tsx(190,29): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/cookie-policy/page.tsx(190,61): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/cookie-policy/page.tsx(190,70): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/cookie-policy/page.tsx(193,64): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/cookie-policy/page.tsx(211,29): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/cookie-policy/page.tsx(211,34): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/cookie-policy/page.tsx(242,29): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/cookie-policy/page.tsx(242,34): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/cookie-policy/page.tsx(277,29): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/cookie-policy/page.tsx(278,33): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/cookie-policy/page.tsx(278,83): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/cookie-policy/page.tsx(279,33): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/cookie-policy/page.tsx(279,82): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/cookie-policy/page.tsx(280,33): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/cookie-policy/page.tsx(280,104): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/cookie-policy/page.tsx(281,33): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/cookie-policy/page.tsx(281,93): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/cookie-policy/page.tsx(282,29): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/cookie-policy/page.tsx(307,29): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/cookie-policy/page.tsx(307,34): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/cookie-policy/page.tsx(405,29): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/cookie-policy/page.tsx(405,34): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/cookie-policy/page.tsx(406,46): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/cookie-policy/page.tsx(407,48): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/cookie-policy/page.tsx(408,54): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/cookie-policy/page.tsx(409,53): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/cookie-policy/page.tsx(410,58): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/privacy-policy/layout.tsx(1,29): error TS2307: Cannot find module 'next' or its corresponding type declarations.
+src/app/legal/privacy-policy/layout.tsx(2,30): error TS2307: Cannot find module 'react' or its corresponding type declarations.
+src/app/legal/privacy-policy/page.tsx(1,24): error TS2307: Cannot find module 'react' or its corresponding type declarations.
+src/app/legal/privacy-policy/page.tsx(4,8): error TS2307: Cannot find module '@mui/material' or its corresponding type declarations.
+src/app/legal/privacy-policy/page.tsx(8,9): error TS2875: This JSX tag requires the module path 'react/jsx-runtime' to exist, but none could be found. Make sure you have types for the appropriate package installed.
+src/app/legal/privacy-policy/page.tsx(18,29): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/privacy-policy/page.tsx(18,59): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/privacy-policy/page.tsx(19,29): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/privacy-policy/page.tsx(19,58): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/privacy-policy/page.tsx(22,74): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/privacy-policy/page.tsx(22,79): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/privacy-policy/page.tsx(23,46): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/privacy-policy/page.tsx(24,48): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/privacy-policy/page.tsx(25,54): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/privacy-policy/page.tsx(26,53): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/privacy-policy/page.tsx(27,58): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/privacy-policy/page.tsx(125,77): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/privacy-policy/page.tsx(125,82): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/privacy-policy/page.tsx(126,46): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/privacy-policy/page.tsx(127,48): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/privacy-policy/page.tsx(128,54): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/privacy-policy/page.tsx(129,53): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/privacy-policy/page.tsx(130,58): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/legal/privacy-policy/page.tsx(130,63): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/page.tsx(2,24): error TS2307: Cannot find module 'react' or its corresponding type declarations.
+src/app/page.tsx(3,19): error TS2307: Cannot find module 'next/image' or its corresponding type declarations.
+src/app/page.tsx(4,18): error TS2307: Cannot find module 'next/link' or its corresponding type declarations.
+src/app/page.tsx(8,8): error TS2307: Cannot find module '@mui/material' or its corresponding type declarations.
+src/app/page.tsx(9,21): error TS2307: Cannot find module '@mui/icons-material/Add' or its corresponding type declarations.
+src/app/page.tsx(11,25): error TS2307: Cannot find module '@/assets/img/home-intro.png' or its corresponding type declarations.
+src/app/page.tsx(15,9): error TS2875: This JSX tag requires the module path 'react/jsx-runtime' to exist, but none could be found. Make sure you have types for the appropriate package installed.
+src/app/page.tsx(74,29): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/page.tsx(76,103): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/page.tsx(77,29): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/page.tsx(81,74): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/page.tsx(82,29): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/page.tsx(82,71): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/page.tsx(120,29): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/page.tsx(121,89): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/providers.tsx(3,19): error TS2307: Cannot find module 'react' or its corresponding type declarations.
+src/app/providers.tsx(4,45): error TS2307: Cannot find module '@mui/material' or its corresponding type declarations.
+src/app/providers.tsx(5,29): error TS2307: Cannot find module '@mui/material/styles' or its corresponding type declarations.
+src/app/providers.tsx(6,24): error TS2307: Cannot find module 'react-redux' or its corresponding type declarations.
+src/app/providers.tsx(18,9): error TS2875: This JSX tag requires the module path 'react/jsx-runtime' to exist, but none could be found. Make sure you have types for the appropriate package installed.
+src/app/providers.tsx(21,17): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/providers.tsx(21,78): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/robots.ts(1,34): error TS2307: Cannot find module 'next' or its corresponding type declarations.
+src/app/services/automation-solutions/layout.tsx(1,29): error TS2307: Cannot find module 'next' or its corresponding type declarations.
+src/app/services/automation-solutions/layout.tsx(2,30): error TS2307: Cannot find module 'react' or its corresponding type declarations.
+src/app/services/automation-solutions/page.tsx(2,24): error TS2307: Cannot find module 'react' or its corresponding type declarations.
+src/app/services/automation-solutions/page.tsx(3,19): error TS2307: Cannot find module 'next/image' or its corresponding type declarations.
+src/app/services/automation-solutions/page.tsx(4,18): error TS2307: Cannot find module 'next/link' or its corresponding type declarations.
+src/app/services/automation-solutions/page.tsx(5,79): error TS2307: Cannot find module '@mui/material' or its corresponding type declarations.
+src/app/services/automation-solutions/page.tsx(7,22): error TS2307: Cannot find module '@mui/icons-material/Wifi' or its corresponding type declarations.
+src/app/services/automation-solutions/page.tsx(8,26): error TS2307: Cannot find module '@mui/icons-material/Videocam' or its corresponding type declarations.
+src/app/services/automation-solutions/page.tsx(9,24): error TS2307: Cannot find module '@/assets/img/automation-solutions-intro.png' or its corresponding type declarations.
+src/app/services/automation-solutions/page.tsx(10,27): error TS2307: Cannot find module '@/assets/img/automation-solutions-approach.png' or its corresponding type declarations.
+src/app/services/automation-solutions/page.tsx(14,9): error TS2875: This JSX tag requires the module path 'react/jsx-runtime' to exist, but none could be found. Make sure you have types for the appropriate package installed.
+src/app/services/internet-connectivity/layout.tsx(1,29): error TS2307: Cannot find module 'next' or its corresponding type declarations.
+src/app/services/internet-connectivity/layout.tsx(2,30): error TS2307: Cannot find module 'react' or its corresponding type declarations.
+src/app/services/internet-connectivity/page.tsx(2,24): error TS2307: Cannot find module 'react' or its corresponding type declarations.
+src/app/services/internet-connectivity/page.tsx(3,19): error TS2307: Cannot find module 'next/image' or its corresponding type declarations.
+src/app/services/internet-connectivity/page.tsx(4,18): error TS2307: Cannot find module 'next/link' or its corresponding type declarations.
+src/app/services/internet-connectivity/page.tsx(5,79): error TS2307: Cannot find module '@mui/material' or its corresponding type declarations.
+src/app/services/internet-connectivity/page.tsx(7,22): error TS2307: Cannot find module '@mui/icons-material/Wifi' or its corresponding type declarations.
+src/app/services/internet-connectivity/page.tsx(8,30): error TS2307: Cannot find module '@mui/icons-material/Architecture' or its corresponding type declarations.
+src/app/services/internet-connectivity/page.tsx(9,24): error TS2307: Cannot find module '@/assets/img/internet-connectivity-intro.png' or its corresponding type declarations.
+src/app/services/internet-connectivity/page.tsx(10,27): error TS2307: Cannot find module '@/assets/img/internet-connectivity-approach.png' or its corresponding type declarations.
+src/app/services/internet-connectivity/page.tsx(14,9): error TS2875: This JSX tag requires the module path 'react/jsx-runtime' to exist, but none could be found. Make sure you have types for the appropriate package installed.
+src/app/services/layout.tsx(1,29): error TS2307: Cannot find module 'next' or its corresponding type declarations.
+src/app/services/layout.tsx(2,30): error TS2307: Cannot find module 'react' or its corresponding type declarations.
+src/app/services/page.tsx(2,24): error TS2307: Cannot find module 'react' or its corresponding type declarations.
+src/app/services/page.tsx(3,18): error TS2307: Cannot find module 'next/link' or its corresponding type declarations.
+src/app/services/page.tsx(6,8): error TS2307: Cannot find module '@mui/material' or its corresponding type declarations.
+src/app/services/page.tsx(8,22): error TS2307: Cannot find module '@mui/icons-material/Wifi' or its corresponding type declarations.
+src/app/services/page.tsx(9,21): error TS2307: Cannot find module '@mui/icons-material/Lan' or its corresponding type declarations.
+src/app/services/page.tsx(10,26): error TS2307: Cannot find module '@mui/icons-material/Videocam' or its corresponding type declarations.
+src/app/services/page.tsx(11,26): error TS2307: Cannot find module '@mui/icons-material/HomeWork' or its corresponding type declarations.
+src/app/services/page.tsx(12,30): error TS2307: Cannot find module '@mui/icons-material/Architecture' or its corresponding type declarations.
+src/app/services/page.tsx(16,9): error TS2875: This JSX tag requires the module path 'react/jsx-runtime' to exist, but none could be found. Make sure you have types for the appropriate package installed.
+src/app/services/surveillance-systems/layout.tsx(1,29): error TS2307: Cannot find module 'next' or its corresponding type declarations.
+src/app/services/surveillance-systems/layout.tsx(2,30): error TS2307: Cannot find module 'react' or its corresponding type declarations.
+src/app/services/surveillance-systems/page.tsx(2,24): error TS2307: Cannot find module 'react' or its corresponding type declarations.
+src/app/services/surveillance-systems/page.tsx(3,19): error TS2307: Cannot find module 'next/image' or its corresponding type declarations.
+src/app/services/surveillance-systems/page.tsx(4,18): error TS2307: Cannot find module 'next/link' or its corresponding type declarations.
+src/app/services/surveillance-systems/page.tsx(5,79): error TS2307: Cannot find module '@mui/material' or its corresponding type declarations.
+src/app/services/surveillance-systems/page.tsx(7,22): error TS2307: Cannot find module '@mui/icons-material/Wifi' or its corresponding type declarations.
+src/app/services/surveillance-systems/page.tsx(8,26): error TS2307: Cannot find module '@mui/icons-material/HomeWork' or its corresponding type declarations.
+src/app/services/surveillance-systems/page.tsx(9,24): error TS2307: Cannot find module '@/assets/img/surveillance-systems-intro.png' or its corresponding type declarations.
+src/app/services/surveillance-systems/page.tsx(10,27): error TS2307: Cannot find module '@/assets/img/surveillance-systems-approach.png' or its corresponding type declarations.
+src/app/services/surveillance-systems/page.tsx(14,9): error TS2875: This JSX tag requires the module path 'react/jsx-runtime' to exist, but none could be found. Make sure you have types for the appropriate package installed.
+src/app/services/technical-consulting/layout.tsx(1,29): error TS2307: Cannot find module 'next' or its corresponding type declarations.
+src/app/services/technical-consulting/layout.tsx(2,30): error TS2307: Cannot find module 'react' or its corresponding type declarations.
+src/app/services/technical-consulting/page.tsx(2,24): error TS2307: Cannot find module 'react' or its corresponding type declarations.
+src/app/services/technical-consulting/page.tsx(3,19): error TS2307: Cannot find module 'next/image' or its corresponding type declarations.
+src/app/services/technical-consulting/page.tsx(4,18): error TS2307: Cannot find module 'next/link' or its corresponding type declarations.
+src/app/services/technical-consulting/page.tsx(5,79): error TS2307: Cannot find module '@mui/material' or its corresponding type declarations.
+src/app/services/technical-consulting/page.tsx(7,21): error TS2307: Cannot find module '@mui/icons-material/Lan' or its corresponding type declarations.
+src/app/services/technical-consulting/page.tsx(8,26): error TS2307: Cannot find module '@mui/icons-material/HomeWork' or its corresponding type declarations.
+src/app/services/technical-consulting/page.tsx(9,24): error TS2307: Cannot find module '@/assets/img/technical-consulting-intro.png' or its corresponding type declarations.
+src/app/services/technical-consulting/page.tsx(10,27): error TS2307: Cannot find module '@/assets/img/technical-consulting-approach.png' or its corresponding type declarations.
+src/app/services/technical-consulting/page.tsx(14,9): error TS2875: This JSX tag requires the module path 'react/jsx-runtime' to exist, but none could be found. Make sure you have types for the appropriate package installed.
+src/app/services/wifi-solutions/layout.tsx(1,29): error TS2307: Cannot find module 'next' or its corresponding type declarations.
+src/app/services/wifi-solutions/layout.tsx(2,30): error TS2307: Cannot find module 'react' or its corresponding type declarations.
+src/app/services/wifi-solutions/page.tsx(2,24): error TS2307: Cannot find module 'react' or its corresponding type declarations.
+src/app/services/wifi-solutions/page.tsx(3,19): error TS2307: Cannot find module 'next/image' or its corresponding type declarations.
+src/app/services/wifi-solutions/page.tsx(4,18): error TS2307: Cannot find module 'next/link' or its corresponding type declarations.
+src/app/services/wifi-solutions/page.tsx(5,79): error TS2307: Cannot find module '@mui/material' or its corresponding type declarations.
+src/app/services/wifi-solutions/page.tsx(7,21): error TS2307: Cannot find module '@mui/icons-material/Lan' or its corresponding type declarations.
+src/app/services/wifi-solutions/page.tsx(8,26): error TS2307: Cannot find module '@mui/icons-material/HomeWork' or its corresponding type declarations.
+src/app/services/wifi-solutions/page.tsx(9,24): error TS2307: Cannot find module '@/assets/img/wifi-solutions-intro.png' or its corresponding type declarations.
+src/app/services/wifi-solutions/page.tsx(10,27): error TS2307: Cannot find module '@/assets/img/wifi-solutions-approach.png' or its corresponding type declarations.
+src/app/services/wifi-solutions/page.tsx(15,9): error TS2875: This JSX tag requires the module path 'react/jsx-runtime' to exist, but none could be found. Make sure you have types for the appropriate package installed.
+src/app/sitemap.ts(1,34): error TS2307: Cannot find module 'next' or its corresponding type declarations.
+src/components/Footer.tsx(1,24): error TS2307: Cannot find module 'react' or its corresponding type declarations.
+src/components/Footer.tsx(2,63): error TS2307: Cannot find module '@mui/material' or its corresponding type declarations.
+src/components/Footer.tsx(3,24): error TS2307: Cannot find module '@mui/icons-material/GitHub' or its corresponding type declarations.
+src/components/Footer.tsx(4,26): error TS2307: Cannot find module '@mui/icons-material/LinkedIn' or its corresponding type declarations.
+src/components/Footer.tsx(5,26): error TS2307: Cannot find module '@mui/icons-material/Facebook' or its corresponding type declarations.
+src/components/Footer.tsx(9,9): error TS2875: This JSX tag requires the module path 'react/jsx-runtime' to exist, but none could be found. Make sure you have types for the appropriate package installed.
+src/components/Header.tsx(1,24): error TS2307: Cannot find module 'react' or its corresponding type declarations.
+src/components/Header.tsx(2,83): error TS2307: Cannot find module '@mui/material' or its corresponding type declarations.
+src/components/Header.tsx(3,22): error TS2307: Cannot find module '@mui/icons-material/Menu' or its corresponding type declarations.
+src/components/Header.tsx(4,22): error TS2307: Cannot find module 'next/link' or its corresponding type declarations.
+src/components/Header.tsx(5,27): error TS2307: Cannot find module 'next/navigation' or its corresponding type declarations.
+src/components/Header.tsx(8,29): error TS7006: Parameter 'state' implicitly has an 'any' type.
+src/components/Header.tsx(12,9): error TS2875: This JSX tag requires the module path 'react/jsx-runtime' to exist, but none could be found. Make sure you have types for the appropriate package installed.
+src/components/Header.tsx(15,126): error TS7006: Parameter 'item' implicitly has an 'any' type.
+src/components/Header.tsx(16,151): error TS7006: Parameter 'e' implicitly has an 'any' type.
+src/components/Header.tsx(17,106): error TS7006: Parameter 'item' implicitly has an 'any' type.
+src/components/IconPaper.tsx(1,24): error TS2307: Cannot find module 'react' or its corresponding type declarations.
+src/components/IconPaper.tsx(2,53): error TS2307: Cannot find module '@mui/material' or its corresponding type declarations.
+src/components/IconPaper.tsx(3,30): error TS2307: Cannot find module '@mui/icons-material/ArrowForward' or its corresponding type declarations.
+src/components/IconPaper.tsx(4,22): error TS2307: Cannot find module 'next/link' or its corresponding type declarations.
+src/components/IconPaper.tsx(6,111): error TS2875: This JSX tag requires the module path 'react/jsx-runtime' to exist, but none could be found. Make sure you have types for the appropriate package installed.
+src/components/consent-manager.tsx(3,78): error TS2307: Cannot find module '@cookieyes/nextjs' or its corresponding type declarations.
+src/components/consent-manager.tsx(5,19): error TS2307: Cannot find module '@cookieyes/scripts' or its corresponding type declarations.
+src/components/consent-manager.tsx(6,14): error TS2580: Cannot find name 'process'. Do you need to install type definitions for node? Try `npm i --save-dev @types/node`.
+src/components/consent-manager.tsx(15,5): error TS2875: This JSX tag requires the module path 'react/jsx-runtime' to exist, but none could be found. Make sure you have types for the appropriate package installed.
+src/components/service-image.tsx(1,19): error TS2307: Cannot find module 'next/image' or its corresponding type declarations.
+src/components/service-image.tsx(2,19): error TS2307: Cannot find module '@mui/material' or its corresponding type declarations.
+src/components/service-image.tsx(16,9): error TS2875: This JSX tag requires the module path 'react/jsx-runtime' to exist, but none could be found. Make sure you have types for the appropriate package installed.
+src/lib/metadata.ts(1,29): error TS2307: Cannot find module 'next' or its corresponding type declarations.
+src/store/reducers/ui.ts(1,27): error TS2307: Cannot find module '@reduxjs/toolkit' or its corresponding type declarations.
+src/store/reducers/ui.ts(25,25): error TS7006: Parameter 'state' implicitly has an 'any' type.
+src/store/store.ts(1,53): error TS2307: Cannot find module '@reduxjs/toolkit' or its corresponding type declarations.
+src/store/store.ts(4,30): error TS2307: Cannot find module 'redux-logger' or its corresponding type declarations.
+src/store/store.ts(5,64): error TS2307: Cannot find module 'react-redux' or its corresponding type declarations.
+src/store/store.ts(11,16): error TS7006: Parameter 'getDefaultMiddleware' implicitly has an 'any' type.

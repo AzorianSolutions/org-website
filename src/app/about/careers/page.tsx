@@ -3,12 +3,12 @@ import * as React from "react";
 import Image from "next/image";
 import Link from "next/link";
 import {Box, Button, Container, Divider, Grid, Stack, Typography} from "@mui/material";
-import IntroImage from '@/assets/img/about-careers.png';
+import IntroImage from '@/assets/img/about-careers.webp';
 
 const Page = () => {
     return (
-        <Container sx={{pt: 5, pb: 6}}>
-            <Stack spacing={6}>
+        <Container sx={{pt: {xs: 4, md: 7}, pb: 6}}>
+            <Stack spacing={{xs: 4, md: 7}}>
                 <Typography variant="h1" className="pageHeader" sx={{textAlign: "center"}}>Careers</Typography>
                 <Grid container spacing={4} sx={{alignItems: "center"}}>
                     <Grid size={{xs: 12, md: 6}}>
@@ -39,7 +39,7 @@ const Page = () => {
                             <Typography>If your expertise complements our services in networking, telecommunications,
                                 surveillance, automation, or other technical disciplines, we would be interested in
                                 learning more about your experience and capabilities.</Typography>
-                            <Box><Button component={Link} href="/contact" variant="outlined">Introduce
+                            <Box><Button component={Link} href="/contact" variant="contained">Introduce
                                 yourself</Button></Box>
                         </Stack>
                     </Grid>

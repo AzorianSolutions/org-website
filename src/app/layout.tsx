@@ -1,20 +1,10 @@
 import type {Metadata} from "next";
 import {createPageMetadata} from "@/lib/metadata";
-import {Geist, Geist_Mono} from "next/font/google";
 import React from "react";
 import Providers from "./providers";
 import CookieYesLoader from "./cookieyes-loader";
 import "./global.scss";
 
-const geistSans = Geist({
-    variable: "--font-geist-sans",
-    subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-    variable: "--font-geist-mono",
-    subsets: ["latin"],
-});
 
 export const metadata: Metadata = {
     ...createPageMetadata({
@@ -35,6 +25,8 @@ export const metadata: Metadata = {
         template: "%s - Azorian Solutions",
     },
     applicationName: "Azorian Solutions",
+    icons: {icon: [{url: "/brand/icons/icon.svg", type: "image/svg+xml"}, {url: "/brand/icons/icon-32.png", sizes: "32x32"}], apple: "/brand/icons/icon-180.png"},
+    manifest: "/manifest.webmanifest",
     robots: {index: true, follow: true},
 };
 
@@ -42,7 +34,7 @@ export default function RootLayout({children}: { children: React.ReactNode }) {
     return (
         <html
             lang="en"
-            className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+            
         >
         <body>
         <CookieYesLoader/>

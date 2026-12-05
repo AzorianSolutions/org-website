@@ -3,12 +3,12 @@ import * as React from "react";
 import Image from "next/image";
 import Link from "next/link";
 import {Box, Button, Container, Divider, Grid, Paper, Stack, Typography} from "@mui/material";
-import IntroImage from "@/assets/img/contact-us.png";
+import IntroImage from "@/assets/img/contact-us.webp";
 
 const Page = () => {
     return (
-        <Container sx={{pt: 5, pb: 6}}>
-            <Stack spacing={6}>
+        <Container sx={{pt: {xs: 4, md: 7}, pb: 6}}>
+            <Stack spacing={{xs: 4, md: 7}}>
                 <Typography variant="h1" className="pageHeader" sx={{textAlign: "center"}}>Contact Us</Typography>
                 <Grid container spacing={4} sx={{alignItems: "center"}}>
                     <Grid size={{xs: 12, md: 6}}>

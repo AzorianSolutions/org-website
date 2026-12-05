@@ -1,19 +1,20 @@
 "use client";
 import * as React from "react";
 import Image from "next/image";
+import Link from "next/link";
 import {
-    Box, Container, Stack, Grid, Typography, Divider,
+    Box, Button, Container, Stack, Grid, Typography, Divider,
     List, ListItem, ListItemIcon, ListItemText
 } from '@mui/material';
 import AddIcon from '@mui/icons-material/Add';
 import SolutionsIntro from './home/SolutionsIntro';
-import IntroPhoto1 from '@/assets/img/home-intro.png';
+import IntroPhoto1 from '@/assets/img/home-intro.webp';
 
 const Page = () => {
     return (
         <>
-            <Container sx={{pt: 5}}>
-                <Stack spacing={6}>
+            <Container sx={{pt: {xs: 4, md: 7}}}>
+                <Stack spacing={{xs: 4, md: 7}}>
                     <Box sx={{display: 'flex', justifyContent: 'center', width: '100%'}}>
                         <Typography
                             variant="h1"
@@ -37,8 +38,12 @@ const Page = () => {
                             </Box>
                         </Typography>
                     </Box>
+                    <Stack direction={{xs:"column",sm:"row"}} spacing={2} sx={{justifyContent:"center"}}>
+                        <Button component={Link} href="/services" variant="contained">Explore our services</Button>
+                        <Button component={Link} href="/contact" variant="outlined">Discuss your project</Button>
+                    </Stack>
                     <Grid container spacing={2}>
-                        <Grid size={{sm: 12, md: 12}} sx={{display: 'flex', justifyContent: 'center'}}>
+                        <Grid size={{xs: 12, md: 12}} sx={{display: 'flex', justifyContent: 'center'}}>
                             <Box
                                 sx={{
                                     position: 'relative',
@@ -53,9 +58,8 @@ const Page = () => {
                             >
                                 <Image
                                     src={IntroPhoto1}
-                                    alt="Home Page Intro Photo"
-                                    width={568}
-                                    height={424}
+                                    alt="Residential and commercial technology infrastructure"
+                                    sizes="(max-width: 1200px) 100vw, 1152px"
                                     priority
                                     style={{
                                         display: 'block',
@@ -66,7 +70,7 @@ const Page = () => {
                                 />
                             </Box>
                         </Grid>
-                        <Grid size={{sm: 12, md: 12}}>
+                        <Grid size={{xs: 12, md: 12}}>
                             <p>Azorian Solutions provides technical consulting services for residential and commercial
                                 environments. We help clients navigate complex technology, identify practical solutions,
                                 and develop systems that address their needs, objectives, and budgets.</p>

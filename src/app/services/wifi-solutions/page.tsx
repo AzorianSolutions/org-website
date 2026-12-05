@@ -6,14 +6,14 @@ import {Box, Button, Container, Divider, Grid, Paper, Stack, Typography} from "@
 import IconPaper from "@/components/IconPaper";
 import LanIcon from "@mui/icons-material/Lan";
 import HomeWorkIcon from "@mui/icons-material/HomeWork";
-import IntroImage from '@/assets/img/wifi-solutions-intro.png';
-import ApproachImage from '@/assets/img/wifi-solutions-approach.png';
+import IntroImage from '@/assets/img/wifi-solutions-intro.webp';
+import ApproachImage from '@/assets/img/wifi-solutions-approach.webp';
 
 
 const Page = () => {
     return (
-        <Container sx={{pt: 5, pb: 6}}>
-            <Stack spacing={6}>
+        <Container sx={{pt: {xs: 4, md: 7}, pb: 6}}>
+            <Stack spacing={{xs: 4, md: 7}}>
                 <Typography variant="h1" className="pageHeader" sx={{textAlign: "center"}}>Wi-Fi Solutions</Typography>
                 <Grid container spacing={4} sx={{alignItems: "center"}}>
                     <Grid size={{xs: 12, md: 6}}>
@@ -23,7 +23,7 @@ const Page = () => {
                             rather than dictate where you can use your devices. We help residential and commercial
                             clients design, troubleshoot, and manage wireless networks with coverage, capacity, and cost
                             in mind.</Typography>
-                        <Button component={Link} href="/contact" variant="outlined">Discuss your needs</Button>
+                        <Button component={Link} href="/contact" variant="contained">Discuss your needs</Button>
                     </Grid>
                     <Grid size={{xs: 12, md: 6}}>
                         <Box
@@ -122,7 +122,7 @@ const Page = () => {
                             <Image
                                 src={ApproachImage}
                                 alt="Wi-Fi Solutions Approach Photo"
-                                priority
+                                loading="lazy"
                                 style={{
                                     display: 'block',
                                     width: '100%',
@@ -160,7 +160,7 @@ const Page = () => {
                         system, tell us what you want to accomplish. We can help you evaluate the next
                         steps.</Typography>
                     <Stack direction={{xs: "column", sm: "row"}} spacing={2} sx={{justifyContent: "center"}}>
-                        <Button component={Link} href="/contact" variant="outlined">Contact us</Button>
+                        <Button component={Link} href="/contact" variant="contained">Contact us</Button>
                         <Button component={Link} href="/services" variant="outlined">Explore all services</Button>
                     </Stack>
                 </Paper>

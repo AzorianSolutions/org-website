@@ -14,7 +14,7 @@ import {
     Typography,
     useMediaQuery,
 } from "@mui/material";
-import {useTheme} from "@/components/theme";
+import {useTheme} from "@mui/material/styles";
 import IconPaper from "@/components/IconPaper";
 
 import WifiIcon from "@mui/icons-material/Wifi";
@@ -106,9 +106,10 @@ const SolutionsIntro = () => {
 
             <Grid size={12}>
                 <Tabs
-                    centered={!isMobile}
+                    
                     orientation={isMobile ? "vertical" : "horizontal"}
-                    variant={isMobile ? "fullWidth" : "standard"}
+                    variant={isMobile ? "fullWidth" : "scrollable"}
+                    scrollButtons="auto"
                     sx={{width: "100%"}}
                     value={value}
                     onChange={handleChange}

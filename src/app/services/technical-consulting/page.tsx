@@ -6,13 +6,13 @@ import {Box, Button, Container, Divider, Grid, Paper, Stack, Typography} from "@
 import IconPaper from "@/components/IconPaper";
 import LanIcon from "@mui/icons-material/Lan";
 import HomeWorkIcon from "@mui/icons-material/HomeWork";
-import IntroImage from "@/assets/img/technical-consulting-intro.png";
-import ApproachImage from "@/assets/img/technical-consulting-approach.png";
+import IntroImage from "@/assets/img/technical-consulting-intro.webp";
+import ApproachImage from "@/assets/img/technical-consulting-approach.webp";
 
 const Page = () => {
     return (
-        <Container sx={{pt: 5, pb: 6}}>
-            <Stack spacing={6}>
+        <Container sx={{pt: {xs: 4, md: 7}, pb: 6}}>
+            <Stack spacing={{xs: 4, md: 7}}>
                 <Typography variant="h1" className="pageHeader" sx={{textAlign: "center"}}>Technical
                     Consulting</Typography>
                 <Grid container spacing={4} sx={{alignItems: "center"}}>
@@ -23,7 +23,7 @@ const Page = () => {
                             contacting us. We help clients clarify requirements, evaluate alternatives, and coordinate
                             technical projects with an emphasis on reliability, capability, and
                             cost-effectiveness.</Typography>
-                        <Button component={Link} href="/contact" variant="outlined">Discuss your needs</Button>
+                        <Button component={Link} href="/contact" variant="contained">Discuss your needs</Button>
                     </Grid>
                     <Grid size={{xs: 12, md: 6}}>
                         <Box
@@ -121,7 +121,7 @@ const Page = () => {
                             <Image
                                 src={ApproachImage}
                                 alt="Technical Consulting Approach Photo"
-                                priority
+                                loading="lazy"
                                 style={{
                                     display: 'block',
                                     width: '100%',
@@ -159,7 +159,7 @@ const Page = () => {
                         system, tell us what you want to accomplish. We can help you evaluate the next
                         steps.</Typography>
                     <Stack direction={{xs: "column", sm: "row"}} spacing={2} sx={{justifyContent: "center"}}>
-                        <Button component={Link} href="/contact" variant="outlined">Contact us</Button>
+                        <Button component={Link} href="/contact" variant="contained">Contact us</Button>
                         <Button component={Link} href="/services" variant="outlined">Explore all services</Button>
                     </Stack>
                 </Paper>

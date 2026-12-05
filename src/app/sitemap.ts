@@ -21,6 +21,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ];
 
     return paths.map((path) => ({
-        url: new URL(path, BASE_URL).href,
+        url: new URL(path === "/" ? path : `${path}/`, BASE_URL).href,
     }));
 }
