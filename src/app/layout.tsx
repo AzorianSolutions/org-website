@@ -1,4 +1,5 @@
 import type {Metadata} from "next";
+import {createPageMetadata} from "@/lib/metadata";
 import {Geist, Geist_Mono} from "next/font/google";
 import React from "react";
 import Providers from "./providers";
@@ -16,12 +17,25 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+    ...createPageMetadata({
+        title: "Technical Consulting & Technology Solutions",
+        description: "Azorian Solutions provides residential and commercial technical consulting for Wi-Fi, internet connectivity, surveillance, automation, and technical projects.",
+        keywords: [
+            "technical consulting",
+            "technology consulting",
+            "residential technology",
+            "commercial technology",
+            "systems integration",
+        ],
+        path: "/",
+    }),
+    metadataBase: new URL("https://azorian.solutions"),
     title: {
-        default: "Technical Consulting Services - Azorian Solutions",
-        template: "%s - Azorian Solutions"
+        default: "Technical Consulting & Technology Solutions - Azorian Solutions",
+        template: "%s - Azorian Solutions",
     },
-    description: "Azorian Solutions is a solutions consultant that specializes in automation, Internet connectivity, WiFi & surveillance systems, and general technical solutions.",
-    keywords: "consulting wireless wisp networking wifi ptp ptmp access point software tower construction fwll fiber microwave mmwave internet surveillance automation"
+    applicationName: "Azorian Solutions",
+    robots: {index: true, follow: true},
 };
 
 export default function RootLayout({children}: { children: React.ReactNode }) {

@@ -70,7 +70,7 @@ function ResponsiveAppBar() {
                             <Link href="/services/internet-connectivity" title={'Internet Connectivity'}>Internet Connectivity</Link>
                             <Link href="/services/surveillance-systems" title={'Surveillance Systems'}>Surveillance Systems</Link>
                             <Link href="/services/automation-solutions" title={'Automation Solutions'}>Automation Solutions</Link>
-                            <Link href="/services/project-planning" title={'Project Planning'}>Project Planning</Link>
+                            <Link href="/services/technical-consulting" title={'Technical Consulting'}>Technical Consulting</Link>
                         </Stack>
                     </Grid>
 

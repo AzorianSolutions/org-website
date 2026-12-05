@@ -1,65 +1,58 @@
+"use client";
 import * as React from "react";
 import Image from "next/image";
-import {
-    Box, Container, Stack, Grid, Typography
-} from '@mui/material';
-import CareersPhoto1 from '@/assets/img/about-careers-img1.jpg';
+import Link from "next/link";
+import {Box, Button, Container, Divider, Grid, Stack, Typography} from "@mui/material";
+import IntroImage from '@/assets/img/about-careers.png';
 
 const Page = () => {
     return (
-        <>
-            <Container sx={{pt: 5}}>
-                <Stack spacing={6}>
-                    <Box sx={{display: 'flex', justifyContent: 'center'}}>
-                        <Typography variant="h1" className="pageHeader">
-                            Careers
-                        </Typography>
-                    </Box>
-                    <Grid container spacing={2}>
-                        <Grid size={{sm: 12, md: 6}}>
-                            <Box
-                                sx={{
-                                    position: 'relative',
-                                    display: 'block',
-                                    width: '100%',
-                                    maxWidth: '568px',
-                                    aspectRatio: '568 / 400',
-                                    lineHeight: 0,
-                                    filter: 'drop-shadow(0 4px 12px rgba(0,0,0,0.12))',
-                                    maskImage: 'radial-gradient(ellipse at center, black 60%, transparent 100%)',
-                                    WebkitMaskImage: 'radial-gradient(ellipse at center, black 60%, transparent 100%)',
-                                }}
-                            >
-                                <Image
-                                    src={CareersPhoto1}
-                                    alt="Company Careers Page Photo"
-                                    width={568}
-                                    height={400}
-                                    priority
-                                    style={{
-                                        display: 'block',
-                                        width: '100%',
-                                        height: '100%',
-                                        objectFit: 'contain',
-                                    }}
-                                />
-                            </Box>
-                        </Grid>
-                        <Grid size={{sm: 12, md: 6}}>
-                            <Typography variant="h2" className="pageSubHeader">
-                                Working for Us
-                            </Typography>
-                            <p>We&apos;re sorry to say that at this time we are not currently seeking any new hires.</p>
-                            <Typography variant="h2" className="pageSubHeader">
-                                Working with Us
-                            </Typography>
-                            <p>We are however always happy to entertain the possibility of adding an outside consultant
-                            to our pool of talent to be called upon as needed.</p>
-                        </Grid>
+        <Container sx={{pt: 5, pb: 6}}>
+            <Stack spacing={6}>
+                <Typography variant="h1" className="pageHeader" sx={{textAlign: "center"}}>Careers</Typography>
+                <Grid container spacing={4} sx={{alignItems: "center"}}>
+                    <Grid size={{xs: 12, md: 6}}>
+                        <Box sx={{
+                            position: "relative",
+                            width: "100%",
+                            maxWidth: 568,
+                            mx: "auto",
+                            aspectRatio: "568 / 400",
+                            borderRadius: 2,
+                            overflow: "hidden",
+                            boxShadow: 8
+                        }}>
+                            <Image src={IntroImage} alt="Technical professionals collaborating on a project" fill
+                                   priority unoptimized sizes="(max-width: 900px) 100vw, 568px"
+                                   style={{objectFit: "cover"}}/>
+                        </Box>
                     </Grid>
-                </Stack>
-            </Container>
-        </>
+                    <Grid size={{xs: 12, md: 6}}>
+                        <Stack spacing={2}>
+                            <Typography variant="h2" className="sectionHeader">Working for Us</Typography>
+                            <Typography>We value curiosity, practical problem-solving, and a commitment to delivering
+                                quality work. We are not currently recruiting employees, but we appreciate your interest
+                                in Azorian Solutions.</Typography>
+                            <Typography variant="h2" className="sectionHeader">Working with Us</Typography>
+                            <Typography>We welcome opportunities to connect with independent technical consultants and
+                                specialists who may be interested in collaborating on future projects.</Typography>
+                            <Typography>If your expertise complements our services in networking, telecommunications,
+                                surveillance, automation, or other technical disciplines, we would be interested in
+                                learning more about your experience and capabilities.</Typography>
+                            <Box><Button component={Link} href="/contact" variant="outlined">Introduce
+                                yourself</Button></Box>
+                        </Stack>
+                    </Grid>
+                </Grid>
+                <Divider/>
+                <Box sx={{textAlign: "center", mx: "auto"}}>
+                    <Typography variant="h2" className="sectionHeader">Interested in collaborating?</Typography>
+                    <Typography sx={{my: 2}}>Tell us about your technical specialties, relevant project experience, and
+                        the types of engagements you are interested in.</Typography>
+                    <Button component={Link} href="mailto:help@azorian.solutions" variant="outlined">Email us</Button>
+                </Box>
+            </Stack>
+        </Container>
     );
 };
 

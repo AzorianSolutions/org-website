@@ -7,7 +7,7 @@ import {
 } from '@mui/material';
 import AddIcon from '@mui/icons-material/Add';
 import SolutionsIntro from './home/SolutionsIntro';
-import IntroPhoto1 from '@/assets/img/home-page-img1.jpg';
+import IntroPhoto1 from '@/assets/img/home-intro.png';
 
 const Page = () => {
     return (
@@ -38,18 +38,17 @@ const Page = () => {
                         </Typography>
                     </Box>
                     <Grid container spacing={2}>
-                        <Grid size={{sm: 12, md: 6}}>
+                        <Grid size={{sm: 12, md: 12}} sx={{display: 'flex', justifyContent: 'center'}}>
                             <Box
                                 sx={{
                                     position: 'relative',
                                     display: 'block',
                                     width: '100%',
-                                    maxWidth: '568px',
-                                    aspectRatio: '568 / 424',
+                                    aspectRatio: '1500 / 790',
                                     lineHeight: 0,
-                                    filter: 'drop-shadow(0 4px 12px rgba(0,0,0,0.12))',
-                                    maskImage: 'radial-gradient(ellipse at center, black 60%, transparent 100%)',
-                                    WebkitMaskImage: 'radial-gradient(ellipse at center, black 60%, transparent 100%)',
+                                    borderRadius: 2,
+                                    overflow: "hidden",
+                                    boxShadow: 8
                                 }}
                             >
                                 <Image
@@ -67,36 +66,44 @@ const Page = () => {
                                 />
                             </Box>
                         </Grid>
-                        <Grid size={{sm: 12, md: 6}}>
-                            <p>Azorian Solutions provides consulting services with expertise in a broad range of
-                                technical
-                                categories related to both consumer and commercial grade solutions.</p>
-                            <p>Here are some more common high-level categories of solutions that we provide consultation
-                                for:</p>
+                        <Grid size={{sm: 12, md: 12}}>
+                            <p>Azorian Solutions provides technical consulting services for residential and commercial
+                                environments. We help clients navigate complex technology, identify practical solutions,
+                                and develop systems that address their needs, objectives, and budgets.</p>
+                            <p>Our expertise spans several areas of technology, allowing us to approach challenges from
+                                both an individual system and a broader infrastructure perspective. Whether you&apos;re
+                                troubleshooting an existing problem, planning a new deployment, or looking to improve
+                                the capabilities of your existing systems, we&apos;re here to help you make informed
+                                decisions and achieve meaningful results.</p>
+                            <p>Our primary areas of expertise include:</p>
                             <List>
                                 <ListItem>
                                     <ListItemIcon>
                                         <AddIcon/>
                                     </ListItemIcon>
-                                    <ListItemText primary="Mesh Wi-Fi system design &amp; troubleshooting."/>
+                                    <ListItemText
+                                        primary="Wi-Fi Solutions – Wireless network design, deployment, troubleshooting, and ongoing system management."/>
                                 </ListItem>
                                 <ListItem>
                                     <ListItemIcon>
                                         <AddIcon/>
                                     </ListItemIcon>
-                                    <ListItemText primary="Internet connectivity via wired and wireless solutions."/>
+                                    <ListItemText
+                                        primary="Internet Connectivity – Internet service provider selection, wired and wireless connectivity, and network design and engineering."/>
                                 </ListItem>
                                 <ListItem>
                                     <ListItemIcon>
                                         <AddIcon/>
                                     </ListItemIcon>
-                                    <ListItemText primary="Surveillance system design &amp; configuration."/>
+                                    <ListItemText
+                                        primary="Surveillance Systems – Video surveillance planning, system configuration, and advanced video intelligence."/>
                                 </ListItem>
                                 <ListItem>
                                     <ListItemIcon>
                                         <AddIcon/>
                                     </ListItemIcon>
-                                    <ListItemText primary="Smart home &amp; premises automation solutions."/>
+                                    <ListItemText
+                                        primary="Automation Solutions – Smart home technology, commercial building automation, and security system design."/>
                                 </ListItem>
                                 <ListItem>
                                     <ListItemIcon>
@@ -106,6 +113,8 @@ const Page = () => {
                                         primary="Technical project planning &amp; coordination."/>
                                 </ListItem>
                             </List>
+                            <p>In addition to these core areas, we offer technical project planning and coordination to
+                                help bring more complex technology initiatives together.</p>
                         </Grid>
                     </Grid>
                     <Divider/>

@@ -1,7 +1,8 @@
 "use client";
 import * as React from "react";
+import Link from "next/link";
 import {
-    Box, Container, Stack, Typography
+    Box, Button, Container, Stack, Typography
 } from '@mui/material';
 import IconPaper from "@/components/IconPaper";
 import WifiIcon from "@mui/icons-material/Wifi";
@@ -20,6 +21,10 @@ const Page = () => {
                             Services
                         </Typography>
                     </Box>
+                    <Box sx={{mx: "auto", textAlign: "center"}}>
+                        <Typography variant="h2" className="sectionHeader">Practical solutions for complex technology challenges</Typography>
+                        <Typography sx={{mt: 2}}>Azorian Solutions provides technical consulting for residential and commercial environments. We help you evaluate options, solve existing problems, and plan technology investments that balance reliability, capability, and cost-effectiveness.</Typography>
+                    </Box>
                     <Box
                         sx={{
                             display: 'grid',
@@ -35,9 +40,9 @@ const Page = () => {
                             <IconPaper
                                 icon={WifiIcon}
                                 title="Wi-Fi Solutions"
-                                content="Interested in Wi-Fi solutions such as system design, troubleshooting, and management?"
+                                content="Build a dependable wireless network with Wi-Fi design, coverage analysis, troubleshooting, optimization, and ongoing management."
                                 linkURL="/services/wifi-solutions"
-                                linkText="More Information"
+                                linkText="Explore Wi-Fi Solutions"
                             />
                         </Box>
 
@@ -45,9 +50,9 @@ const Page = () => {
                             <IconPaper
                                 icon={LanIcon}
                                 title="Internet Connectivity"
-                                content="Interested in Internet connectivity and network design, troubleshooting, and management?"
+                                content="Find the right internet service and make the most of it with wired and wireless network design, rural connectivity planning, and troubleshooting."
                                 linkURL="/services/internet-connectivity"
-                                linkText="More Information"
+                                linkText="Explore Internet Connectivity"
                             />
                         </Box>
 
@@ -55,9 +60,9 @@ const Page = () => {
                             <IconPaper
                                 icon={VideocamIcon}
                                 title="Surveillance Systems"
-                                content="Interested in surveillance system design, configuration, and management?"
+                                content="Gain meaningful visibility into your property with surveillance planning, camera and recorder configuration, video analytics, and system integration."
                                 linkURL="/services/surveillance-systems"
-                                linkText="More Information"
+                                linkText="Explore Surveillance Systems"
                             />
                         </Box>
 
@@ -65,21 +70,26 @@ const Page = () => {
                             <IconPaper
                                 icon={HomeWorkIcon}
                                 title="Automation Solutions"
-                                content="Interested in smart home, building automation, or security system services?"
+                                content="Bring connected technologies together with smart home automation, commercial building controls, centralized monitoring, and integrated security."
                                 linkURL="/services/automation-solutions"
-                                linkText="More Information"
+                                linkText="Explore Automation Solutions"
                             />
                         </Box>
 
                         <Box sx={{gridColumn: {xs: '1 / -1', md: '4 / span 2'}}}>
                             <IconPaper
                                 icon={ArchitectureIcon}
-                                title="Project Planning"
-                                content="Have a technical project that you need planned and/or coordinated?"
-                                linkURL="/services/project-planning"
-                                linkText="More Information"
+                                title="Technical Consulting"
+                                content="Move technical projects forward with technology assessments, solution selection, infrastructure planning, and project coordination."
+                                linkURL="/services/technical-consulting"
+                                linkText="Explore Technical Consulting"
                             />
                         </Box>
+                    </Box>
+                    <Box sx={{textAlign: "center", pb: 4}}>
+                        <Typography variant="h2" className="sectionHeader">Not sure where to start?</Typography>
+                        <Typography sx={{my: 2}}>Your needs may span several service areas. Tell us what you want to accomplish, and we can help identify a practical way forward.</Typography>
+                        <Button component={Link} href="/contact" variant="outlined">Discuss your project</Button>
                     </Box>
                 </Stack>
             </Container>
