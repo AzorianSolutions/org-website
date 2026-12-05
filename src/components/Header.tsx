@@ -6,7 +6,7 @@ import MenuIcon from '@mui/icons-material/Menu';
 import Image from "next/image";
 import NextLink from 'next/link';
 import {useAppSelector} from '@/store/store';
-import LogoFull from '@/assets/img/logo-full.ai.png';
+import LogoFull from '@/assets/img/logo-full.png';
 
 
 function ResponsiveAppBar() {
